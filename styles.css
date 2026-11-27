@@ -285,7 +285,8 @@ h2 {
 .tooltip {
   position: fixed;
   z-index: 20;
-  max-width: 280px;
+  width: max-content;
+  max-width: min(280px, calc(100% - 16px));
   background: #172033;
   color: #fff;
   padding: 10px 12px;

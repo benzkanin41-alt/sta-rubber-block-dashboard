@@ -439,8 +439,16 @@ function showTooltip(event) {
 }
 
 function moveTooltip(event) {
-  el.tooltip.style.left = `${event.clientX + 14}px`;
-  el.tooltip.style.top = `${event.clientY + 14}px`;
+  const gap = 14;
+  const inset = 8;
+  const { clientWidth, clientHeight } = document.documentElement;
+  const { offsetWidth, offsetHeight } = el.tooltip;
+  const right = event.clientX + gap;
+  const below = event.clientY + gap;
+  const left = right + offsetWidth + inset <= clientWidth ? right : event.clientX - gap - offsetWidth;
+  const top = below + offsetHeight + inset <= clientHeight ? below : event.clientY - gap - offsetHeight;
+  el.tooltip.style.left = `${Math.max(inset, left)}px`;
+  el.tooltip.style.top = `${Math.max(inset, top)}px`;
 }
 
 function hideTooltip() {
