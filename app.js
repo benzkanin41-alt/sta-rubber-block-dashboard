@@ -314,6 +314,7 @@ function buildSeries() {
 }
 
 function renderChart() {
+  hideTooltip();
   const series = buildSeries();
   const visibleRows = rowsForGrain();
   el.chartTitle.textContent = `${grainOptions.find((g) => g.id === state.grain).label} · ${valueLabel()}`;
@@ -443,12 +444,17 @@ function moveTooltip(event) {
   const inset = 8;
   const { clientWidth, clientHeight } = document.documentElement;
   const { offsetWidth, offsetHeight } = el.tooltip;
-  const right = event.clientX + gap;
-  const below = event.clientY + gap;
-  const left = right + offsetWidth + inset <= clientWidth ? right : event.clientX - gap - offsetWidth;
-  const top = below + offsetHeight + inset <= clientHeight ? below : event.clientY - gap - offsetHeight;
-  el.tooltip.style.left = `${Math.max(inset, left)}px`;
-  el.tooltip.style.top = `${Math.max(inset, top)}px`;
+  // Use the rendered plot bounds so the tooltip clears both axes and the detail panel.
+  const axis = el.chart.querySelector(".axis-line").getBoundingClientRect();
+  const minX = Math.max(inset, axis.left);
+  const maxX = Math.min(clientWidth - inset, axis.right) - offsetWidth;
+  const minY = Math.max(inset, el.chart.getBoundingClientRect().top);
+  const maxY = Math.min(clientHeight - inset, axis.top) - offsetHeight;
+  if (maxX < minX || maxY < minY) return hideTooltip();
+  const left = event.clientX + gap <= maxX ? event.clientX + gap : event.clientX - gap - offsetWidth;
+  const top = event.clientY + gap <= maxY ? event.clientY + gap : event.clientY - gap - offsetHeight;
+  el.tooltip.style.left = `${Math.max(minX, Math.min(maxX, left))}px`;
+  el.tooltip.style.top = `${Math.max(minY, Math.min(maxY, top))}px`;
 }
 
 function hideTooltip() {
@@ -579,6 +585,9 @@ function downloadCsv() {
   URL.revokeObjectURL(url);
 }
 
+window.addEventListener("scroll", () => {
+  if (!el.tooltip.hidden && !el.chart.querySelector(".point:hover")) hideTooltip();
+}, { passive: true });
 window.addEventListener("resize", () => {
   if (state.data) renderChart();
 });

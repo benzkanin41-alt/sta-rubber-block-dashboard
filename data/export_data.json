@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "ยอดส่งออกยางแท่ง HS 400122",
-    "generated_at": "2026-12-25T04:17:29.651736+00:00",
+    "generated_at": "2026-12-25T07:08:17.366303+00:00",
     "source_name": "Thailand Ministry of Commerce Trade Report",
     "source_url": "https://tradereport.moc.go.th/th/stat/reporthscodeexport01",
     "result_endpoint": "https://tradereport.moc.go.th/stat/reporthscodeexport01/result",
@@ -16,9 +16,9 @@
     "value_unit_display": "THB million",
     "latest_year_ce": 2026,
     "latest_year_be": 2569,
-    "latest_month": 10,
-    "latest_month_name_th": "ต.ค.",
-    "coverage": "2023-01 to 2026-10",
+    "latest_month": 11,
+    "latest_month_name_th": "พ.ย.",
+    "coverage": "2023-01 to 2026-11",
     "workbook_reference": "local STA workbook"
   },
   "definitions": {
@@ -1201,7 +1201,7 @@
         1
       ],
       "source_country": "โลก",
-      "report_latest_month": "ตุลาคม",
+      "report_latest_month": "พฤศจิกายน",
       "report_latest_year": 2569,
       "report_condition": "ประจำปี 2569, เดือน ม.ค., สกุลเงิน บาท, เรียงลำดับข้อมูล มูลค่า (จากมากไปน้อย), พิกัดกรมศุลกากร (400122 (KGM) : ยางธรรมชาติที่กำหนดไว้ในทางเทคนิค (ทีเอสเอ็นอาร์))",
       "quantity_mkg_mom": -0.18100110879087417,
@@ -1233,7 +1233,7 @@
         2
       ],
       "source_country": "โลก",
-      "report_latest_month": "ตุลาคม",
+      "report_latest_month": "พฤศจิกายน",
       "report_latest_year": 2569,
       "report_condition": "ประจำปี 2569, เดือน ก.พ., สกุลเงิน บาท, เรียงลำดับข้อมูล มูลค่า (จากมากไปน้อย), พิกัดกรมศุลกากร (400122 (KGM) : ยางธรรมชาติที่กำหนดไว้ในทางเทคนิค (ทีเอสเอ็นอาร์))",
       "quantity_mkg_mom": 0.08801086613075015,
@@ -1265,7 +1265,7 @@
         3
       ],
       "source_country": "โลก",
-      "report_latest_month": "ตุลาคม",
+      "report_latest_month": "พฤศจิกายน",
       "report_latest_year": 2569,
       "report_condition": "ประจำปี 2569, เดือน มี.ค., สกุลเงิน บาท, เรียงลำดับข้อมูล มูลค่า (จากมากไปน้อย), พิกัดกรมศุลกากร (400122 (KGM) : ยางธรรมชาติที่กำหนดไว้ในทางเทคนิค (ทีเอสเอ็นอาร์))",
       "quantity_mkg_mom": -0.06091297086261649,
@@ -1297,7 +1297,7 @@
         4
       ],
       "source_country": "โลก",
-      "report_latest_month": "ตุลาคม",
+      "report_latest_month": "พฤศจิกายน",
       "report_latest_year": 2569,
       "report_condition": "ประจำปี 2569, เดือน เม.ย., สกุลเงิน บาท, เรียงลำดับข้อมูล มูลค่า (จากมากไปน้อย), พิกัดกรมศุลกากร (400122 (KGM) : ยางธรรมชาติที่กำหนดไว้ในทางเทคนิค (ทีเอสเอ็นอาร์))",
       "quantity_mkg_mom": -0.11064193724589111,
@@ -1329,7 +1329,7 @@
         5
       ],
       "source_country": "โลก",
-      "report_latest_month": "ตุลาคม",
+      "report_latest_month": "พฤศจิกายน",
       "report_latest_year": 2569,
       "report_condition": "ประจำปี 2569, เดือน พ.ค., สกุลเงิน บาท, เรียงลำดับข้อมูล มูลค่า (จากมากไปน้อย), พิกัดกรมศุลกากร (400122 (KGM) : ยางธรรมชาติที่กำหนดไว้ในทางเทคนิค (ทีเอสเอ็นอาร์))",
       "quantity_mkg_mom": 0.007075842041432523,
@@ -1361,7 +1361,7 @@
         6
       ],
       "source_country": "โลก",
-      "report_latest_month": "ตุลาคม",
+      "report_latest_month": "พฤศจิกายน",
       "report_latest_year": 2569,
       "report_condition": "ประจำปี 2569, เดือน มิ.ย., สกุลเงิน บาท, เรียงลำดับข้อมูล มูลค่า (จากมากไปน้อย), พิกัดกรมศุลกากร (400122 (KGM) : ยางธรรมชาติที่กำหนดไว้ในทางเทคนิค (ทีเอสเอ็นอาร์))",
       "quantity_mkg_mom": 0.024686902856406068,
@@ -1393,7 +1393,7 @@
         7
       ],
       "source_country": "โลก",
-      "report_latest_month": "ตุลาคม",
+      "report_latest_month": "พฤศจิกายน",
       "report_latest_year": 2569,
       "report_condition": "ประจำปี 2569, เดือน ก.ค., สกุลเงิน บาท, เรียงลำดับข้อมูล มูลค่า (จากมากไปน้อย), พิกัดกรมศุลกากร (400122 (KGM) : ยางธรรมชาติที่กำหนดไว้ในทางเทคนิค (ทีเอสเอ็นอาร์))",
       "quantity_mkg_mom": 0.28440835046541624,
@@ -1425,7 +1425,7 @@
         8
       ],
       "source_country": "โลก",
-      "report_latest_month": "ตุลาคม",
+      "report_latest_month": "พฤศจิกายน",
       "report_latest_year": 2569,
       "report_condition": "ประจำปี 2569, เดือน ส.ค., สกุลเงิน บาท, เรียงลำดับข้อมูล มูลค่า (จากมากไปน้อย), พิกัดกรมศุลกากร (400122 (KGM) : ยางธรรมชาติที่กำหนดไว้ในทางเทคนิค (ทีเอสเอ็นอาร์))",
       "quantity_mkg_mom": -0.18047957164558892,
@@ -1457,7 +1457,7 @@
         9
       ],
       "source_country": "โลก",
-      "report_latest_month": "ตุลาคม",
+      "report_latest_month": "พฤศจิกายน",
       "report_latest_year": 2569,
       "report_condition": "ประจำปี 2569, เดือน ก.ย., สกุลเงิน บาท, เรียงลำดับข้อมูล มูลค่า (จากมากไปน้อย), พิกัดกรมศุลกากร (400122 (KGM) : ยางธรรมชาติที่กำหนดไว้ในทางเทคนิค (ทีเอสเอ็นอาร์))",
       "quantity_mkg_mom": 0.12298016957779412,
@@ -1489,7 +1489,7 @@
         10
       ],
       "source_country": "โลก",
-      "report_latest_month": "ตุลาคม",
+      "report_latest_month": "พฤศจิกายน",
       "report_latest_year": 2569,
       "report_condition": "ประจำปี 2569, เดือน ต.ค., สกุลเงิน บาท, เรียงลำดับข้อมูล มูลค่า (จากมากไปน้อย), พิกัดกรมศุลกากร (400122 (KGM) : ยางธรรมชาติที่กำหนดไว้ในทางเทคนิค (ทีเอสเอ็นอาร์))",
       "quantity_mkg_mom": 0.11680562844648845,
@@ -1501,6 +1501,38 @@
       "asp_baht_per_kg_mom": 0.04010826102969878,
       "asp_baht_per_kg_qoq": null,
       "asp_baht_per_kg_yoy": 0.33268389299698264
+    },
+    {
+      "period": "2026-11",
+      "grain": "monthly",
+      "year_ce": 2026,
+      "year_be": 2569,
+      "month": 11,
+      "month_name_th": "พ.ย.",
+      "period_label": "พ.ย. 2569",
+      "quarter": 4,
+      "quantity_kg": 146118494.0,
+      "value_baht": 12348501773.0,
+      "quantity_mkg": 146.118494,
+      "value_mbaht": 12348.501773,
+      "asp_baht_per_kg": 84.51019056492602,
+      "is_complete": true,
+      "months_in_period": [
+        11
+      ],
+      "source_country": "โลก",
+      "report_latest_month": "พฤศจิกายน",
+      "report_latest_year": 2569,
+      "report_condition": "ประจำปี 2569, เดือน พ.ย., สกุลเงิน บาท, เรียงลำดับข้อมูล มูลค่า (จากมากไปน้อย), พิกัดกรมศุลกากร (400122 (KGM) : ยางธรรมชาติที่กำหนดไว้ในทางเทคนิค (ทีเอสเอ็นอาร์))",
+      "quantity_mkg_mom": 0.031264904823367745,
+      "quantity_mkg_qoq": null,
+      "quantity_mkg_yoy": 0.37470040663308235,
+      "value_mbaht_mom": 0.09030462998915545,
+      "value_mbaht_qoq": null,
+      "value_mbaht_yoy": 0.8969002527997381,
+      "asp_baht_per_kg_mom": 0.05724981514415051,
+      "asp_baht_per_kg_qoq": null,
+      "asp_baht_per_kg_yoy": 0.3798644734859924
     }
   ],
   "quarterly": [
@@ -1962,14 +1994,15 @@
       "quarter": 4,
       "quarter_label": "Q4",
       "period_label": "Q4 2569",
-      "quantity_kg": 141688613.0,
-      "value_baht": 11325735426.0,
-      "quantity_mkg": 141.688613,
-      "value_mbaht": 11325.735426,
-      "asp_baht_per_kg": 79.93398471618886,
+      "quantity_kg": 287807107.0,
+      "value_baht": 23674237199.0,
+      "quantity_mkg": 287.807107,
+      "value_mbaht": 23674.237199,
+      "asp_baht_per_kg": 82.2573057551355,
       "is_complete": false,
       "months_in_period": [
-        10
+        10,
+        11
       ],
       "source_country": "โลก",
       "quantity_mkg_mom": null,
@@ -2101,11 +2134,11 @@
       "year_ce": 2026,
       "year_be": 2569,
       "period_label": "2569",
-      "quantity_kg": 1191414531.0,
-      "value_baht": 82993367224.0,
-      "quantity_mkg": 1191.414531,
-      "value_mbaht": 82993.367224,
-      "asp_baht_per_kg": 69.65952241185147,
+      "quantity_kg": 1337533025.0,
+      "value_baht": 95341868997.0,
+      "quantity_mkg": 1337.533025,
+      "value_mbaht": 95341.868997,
+      "asp_baht_per_kg": 71.28188030871237,
       "is_complete": false,
       "months_in_period": [
         1,
@@ -2117,7 +2150,8 @@
         7,
         8,
         9,
-        10
+        10,
+        11
       ],
       "source_country": "โลก",
       "quantity_mkg_mom": null,
